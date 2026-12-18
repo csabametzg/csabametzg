@@ -1,42 +1,58 @@
-# Hi, I'm Csaba 👋
+# Hi, I'm Csaba Meszaros
 
-Python Automation Developer focused on automation, API integrations and data processing.
+**People · Business · Technology**
 
-## 🔧 Technologies
-- Python
-- REST APIs (requests)
-- Automation scripting
-- Data processing (JSON, CSV)
-- WooCommerce API
+I combine professional experience in international customer relations,
+business operations, digital entrepreneurship and technology.
 
-## 🚀 Projects
+My main interests are understanding how systems work, identifying patterns
+in data and customer behaviour, improving business processes, and developing
+practical solutions to real-world problems.
 
-### Eyeson Room Flow Explorer
-FastAPI + JavaScript demo project for exploring the Eyeson REST API room creation workflow.
+## Areas of interest
 
-### AutoPi OpenAPI Explorer
-A Python-based OpenAPI parser and endpoint explorer built from the public AutoPi OpenAPI specification.
+- Business operations and process improvement
+- Data analytics and business intelligence
+- Customer behaviour and e-commerce analytics
+- Business process automation
+- API integrations and data processing
+- Cross-functional problem-solving
 
-### Startup Outreach Finder
-Python automation tool that collects, analyzes, scores, and prioritizes startup leads for targeted outreach.
+## Selected projects
 
-### User Posts Report Generator
-Python automation script that fetches user and post data from a public API, processes the data, and generates reports in JSON, TXT, and CSV formats.
+### Business Analytics & Automation
 
-### Ecommerce Analytics Pipeline
-Python-based ecommerce data pipeline with REST API ingestion, SQLite storage, analytics, and automated reporting with CLI support.
+- **E-commerce Analytics Pipeline** — sales data processing,
+  analytics and automated reporting.
+- **E-commerce Marketing Data Aggregator** — combining sales
+  and marketing data to support business decisions.
+- **WooCommerce Daily Report Automation** — automated order
+  reporting and inventory alerts.
+- **Startup Outreach Finder** — lead collection, analysis
+  and prioritisation.
 
-### WooCommerce Daily Report Automation
-Python script that retrieves WooCommerce order data and sends automated email reports.
+### Technical Exploration & API Integration
 
-### E-commerce Marketing Data Aggregator
-Python project that aggregates e-commerce order data and email marketing campaign data into a simple business performance report.
+- **Eyeson Room Flow Explorer** — exploring API workflows
+  and frontend-backend integration.
+- **AutoPi OpenAPI Explorer** — exploring API structures
+  and processing technical specifications.
+- **User Posts Report Generator** — data collection,
+  transformation and reporting.
 
+## Digital Entrepreneurship
 
+Founder of [PythonProject.hu](https://pythonproject.hu),
+an independent online learning platform.
 
+My responsibilities combine business operations, customer acquisition,
+marketing analytics, customer relations and technology.
 
-## 🌐 Website
-https://pythonproject.hu
+## Tools & Technologies
 
-## 📫 Contact
-LinkedIn: https://linkedin.com/in/mcsaba
+Python · REST APIs · SQL · SQLite · CSV · JSON · Git · Linux
+
+## Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/mcsaba/)
+- [PythonProject.hu](https://pythonproject.hu)
